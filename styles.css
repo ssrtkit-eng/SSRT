@@ -1,0 +1,159 @@
+.hero {
+  background-image: url('images/hero-bg.jpg'); /* Replace with your image path or URL */
+  background-size: cover;          /* Make it cover the whole header */
+  background-position: center;     /* Center the image */
+  background-repeat: no-repeat;    /* Prevent tiling */
+  min-height: 100vh;                /* Full viewport height (hero effect) */
+  position: relative;
+}
+
+.hero::before {
+  /* Optional dark overlay for better text visibility  */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); /* Adjust transparency */
+  z-index: 1;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 2; /* Keep text above overlay */
+}
+
+.important-info-box {
+  background: #fffbe7;
+  border: 2px solid #ffcb6b;
+  color: #7d5230;
+  padding: 1.2rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1.12rem;
+  text-align: center;
+  margin: 2rem auto 1rem auto;
+  box-shadow: 0 2px 12px rgba(125,82,48,0.08);
+  max-width: 650px;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8f9fa;
+}
+
+/* HERO SECTION */
+.hero {
+  min-height: 100vh;
+  padding: 2rem;
+  backdrop-filter: brightness(0.85);
+}
+
+/* ABOUT PAGE IMAGE */
+.col-lg-6 img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* PARALLAX SECTION */
+.parallax {
+  background: url('parallax-temple.jpg') center/cover fixed no-repeat;
+}
+
+/* ANIMATE ON SCROLL */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* MOBILE OPTIMIZATION */
+@media (max-width: 576px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p {
+    font-size: 1.1rem;
+  }
+}
+
+/* For all footer links */
+footer a {
+  text-decoration: none;
+}
+
+/* ===== Contact Us Page Styles ===== */
+body {
+  background-color: #f5f5f5;
+}
+
+/* Main Contact Section */
+#contact-us {
+  background-color: #ffffff;
+  padding: 40px 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  margin-top: 40px;
+}
+
+/* Form Labels */
+.contact-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+/* Inputs & Textarea */
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+
+/* Submit Button */
+.contact-form button {
+  width: 100%;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #198754; /* Bootstrap green */
+  color: white;
+  transition: background 0.2s ease;
+}
+
+.contact-form button:hover {
+  background-color: #145f3c;
+}
+
+/* Social Media Section */
+.social-links {
+  margin-top: 30px;
+}
+
+.social-links h4 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.social-links a {
+  font-size: 2rem; /* Icon size */
+  color: #555;
+  margin: 0 15px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social-links a:hover {
+  color: #000;
+  transform: scale(1.1);
+}

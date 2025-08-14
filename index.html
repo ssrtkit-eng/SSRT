@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+@keyframes waveSwing {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(15deg);
+  }
+  75% {
+    transform: rotate(-15deg);
+  }
+}
+.animated-wave-swing {
+  animation: waveSwing 3s ease-in-out infinite;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sri Seetha Ramar Temple</title>
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<header class="hero d-flex flex-column justify-content-center align-items-center text-center text-light">
+  <h1 class="display-3 animate__animated animate__fadeInDown"><b>Sri Seetha Ramar Temple</b></h1>
+  <p class="lead animate__animated animate__fadeInUp">Sacred Services & Blessings Online</p>
+  <a href="#services" class="btn btn-warning btn-lg mt-3 shadow-lg">Explore More</a>
+</header>
+
+<!-- PNG Image before Important Information -->
+<div class="text-center my-3">
+  <img src="images/new.png" alt="NEW" class="animated-wave-swing" style="max-width:80px; height:auto;">
+</div>
+
+<!-- Important Information Notice -->
+<div class="alert alert-warning shadow text-center my-4" role="alert" style="font-size:1.15rem;">
+  <strong>Important Information:</strong>
+  <span>
+    The marriage hall is under construction. Probably it will be open in 2026.
+  </span>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">SSRT</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        <li class="nav-item">
+          <a class="nav-link" href="events.html">Events</a>
+        <li class="nav-item">
+          <a class="nav-link" href="donation.html">Donation</a>
+        <li class="nav-item">
+          <a class="nav-link" href="about us.html">About</a>
+        <li class="nav-item">
+          <a class="nav-link" href="contact us.html">Contact</a>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- More Info -->
+<section id="more-info" class="container py-5">
+  <div class="row g-4 justify-content-center">
+    <!-- Box 1 -->
+    <div class="col-md-6 col-lg-3 text-center service-card">
+      <div class="card shadow-lg p-3 animate-on-scroll">
+        <h4>Events</h4>
+        <p>Upcoming Events.</p>
+        <a href="events.html" class="btn btn-success w-100">View</a>
+      </div>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="col-md-6 col-lg-3 text-center service-card">
+      <div class="card shadow-lg p-3 animate-on-scroll">
+        <h4>Donations</h4>
+        <p>Offer your donations securely online.</p>
+        <a href="donation.html" class="btn btn-success w-100">Donate</a>
+      </div>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="col-md-6 col-lg-3 text-center service-card">
+      <div class="card shadow-lg p-3 animate-on-scroll">
+        <h4>About us</h4>
+        <p>History of Temple.</p>
+        <a href="about us.html" class="btn btn-success w-100">Know More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white py-3 text-center">
+  © 2025 <a href="https://www.ssrttrust.com" class="text-white">www.ssrttrust.com</a> — All rights reserved
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+
+<!-- 🌸 Floating Circular Music Player -->
+<div id="music-player" title="SSRT Music">
+  <button id="toggle-music" aria-label="SSRT Music">
+    ▶
+  </button>
+  <audio id="bg-music" src="audio/temple-bg-song.mp3" loop></audio>
+</div>
+
+<style>
+  /* 🎵 Fixed circular music player styling with temple gold theme */
+  #music-player {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    /* circular container */
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #d4af37; /* gold color */
+    box-shadow:
+      0 0 10px #d4af37,
+      inset 0 0 10px #ffd700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  #toggle-music {
+    all: unset; /* reset default button styles */
+    font-size: 28px;
+    color: #000000cc;
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  #toggle-music:hover {
+    background-color: #ffd700cc; /* lighter gold on hover */
+    color: #000;
+  }
+
+  #toggle-music:focus-visible {
+    outline: 2px solid #ffd700; /* visible outline for accessibility */
+    outline-offset: 3px;
+  }
+</style>
+
+<script>
+  const audio = document.getElementById('bg-music');
+  const toggleBtn = document.getElementById('toggle-music');
+  const musicPlayerDiv = document.getElementById('music-player');
+
+  // Restore previously saved playback time and state from localStorage
+  const savedTime = localStorage.getItem('music-time');
+  const wasPlaying = localStorage.getItem('music-playing') === 'true';
+
+  if (savedTime) {
+    audio.currentTime = parseFloat(savedTime);
+  }
+
+  if (wasPlaying) {
+    audio.play().catch(() => {
+      // Autoplay might be blocked; user will need to click button
+    });
+    toggleBtn.textContent = "⏸";
+  } else {
+    toggleBtn.textContent = "▶";
+  }
+
+  // Toggle play/pause when user clicks on the button or button container
+  toggleBtn.addEventListener('click', toggleMusic);
+  musicPlayerDiv.addEventListener('click', (e) => {
+    // Avoid double toggle when clicking button inside container
+    if (e.target === musicPlayerDiv) {
+      toggleMusic();
+    }
+  });
+
+  function toggleMusic() {
+    if (audio.paused) {
+      audio.play();
+      toggleBtn.textContent = "⏸";
+      localStorage.setItem('music-playing', 'true');
+    } else {
+      audio.pause();
+      toggleBtn.textContent = "▶";
+      localStorage.setItem('music-playing', 'false');
+    }
+  }
+
+  // Save playback position every second
+  setInterval(() => {
+    localStorage.setItem('music-time', audio.currentTime);
+  }, 1000);
+</script>
+
+</body>
+</html>
